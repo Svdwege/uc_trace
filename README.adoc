@@ -1,0 +1,9 @@
+= README 
+
+
+== TODO 
+
+
+- [] create stm32 project which dumps a bunch of data through the ITM 
+- [] view openocd output of the trace info: redirect tcp to console
+
